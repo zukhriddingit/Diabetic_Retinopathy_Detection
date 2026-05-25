@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local data and outputs
+data/raw/
+data/processed/
+artifacts/
+wandb/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Keep folder structure
+!data/
+!data/raw/
+!data/raw/.gitkeep
+!data/processed/
+!data/processed/.gitkeep
+!artifacts/
+!artifacts/.gitkeep
